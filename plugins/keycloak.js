@@ -137,7 +137,7 @@ export default async (context, inject) => {
  */
 async function getKeycloakSettings(context) {
   let keycloakConfig = {
-    url: context.env.keycloakUrl || 'https://public-facility.staging.dafni.rl.ac.uk/keycloak/',
+    url: context.env.keycloakUrl || 'https://facility.staging.dafni.rl.ac.uk/keycloak/',
     realm: context.env.keycloakRealm || 'Staging',
     clientId: context.env.keycloakClient || 'dafni-main',
   }
